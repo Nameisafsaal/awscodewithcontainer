@@ -2,7 +2,7 @@ Permission for codebuild role :
 
 
 Hands-On Lab: CI/CD Pipeline for Spring Boot on Amazon ECS
-Architecture Overview
+Architecture Overview     
 
     1. GitHub Repository: Stores source code & buildspec.yml.
        
